@@ -1,0 +1,1 @@
+Primefaclearner is a Python script designed to efficiently generate prime factorizations for numbers within a specified range. The user has to guess the prime factorization of a random number in the given range.
